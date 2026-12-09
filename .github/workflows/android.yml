@@ -93,4 +93,5 @@ jobs:
         with:
           name: app-debug (recommended)
           path: out/app-debug.*
+          compression-level: 0
 
