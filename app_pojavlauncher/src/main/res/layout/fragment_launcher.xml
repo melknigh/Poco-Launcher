@@ -134,6 +134,7 @@
 		android:layout_marginBottom="@dimen/_15sdp"
 
 		android:textAllCaps="true"
+            android:textColor="#101511"
 		android:text="@string/main_play"
 		app:layout_constraintBottom_toBottomOf="parent"
 		/>
